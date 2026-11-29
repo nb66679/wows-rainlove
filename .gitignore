@@ -1,0 +1,14 @@
+config.ini
+installed.json
+*.mp3
+*.flac
+*.wav
+*.ogg
+*.flag
+*.lock
+*.log
+*.log.*
+tmp*/
+__pycache__/
+*.pyc
+Main.backup-*.py
